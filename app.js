@@ -11,7 +11,7 @@ const SHAPES = {
   grid: 'M2.5 2.5h13v13h-13zM2.5 7h13M2.5 11h13M7 2.5v13M11 2.5v13',
 };
 const icon = name => `<svg viewBox="0 0 18 18"><path d="${SHAPES[name]}"/></svg>`;
-const tile = name => `<b class="ico">${icon(name)}</b>`;
+const tile = name => `<b class="ico ${name}">${icon(name)}</b>`;
 const color = (c, letter = '') => `<b class="ico" style="background:${c}">${letter}</b>`;
 const row = ([ico, title, sub, kind], selected) =>
   `<div class="row${selected ? ' sel' : ''}">${ico}<span>${title}${sub ? ` <i>${sub}</i>` : ''}</span><em>${kind}</em></div>`;
@@ -41,7 +41,7 @@ const demos = [
   { name: 'Apps', query: 'calc', action: 'Open Application',
     html: () => '<small>Results</small>' + row([color('#2b88d8', '='), 'Calculator', '', 'Application'], true) + use('calc') },
   { name: 'Calculator', query: '12eur to nok', action: 'Copy Answer',
-    html: () => '<small>Calculator · European Central Bank reference rates</small><div class="calc"><span>12 EUR</span><i></i><span>127.47 NOK</span></div>' + use('12eur to nok') },
+    html: () => '<small>Calculator · European Central Bank reference rates</small><div class="calc"><span>12 EUR<small>Euro</small></span><i></i><span>127.47 NOK<small>Norwegian Krone</small></span></div>' + use('12eur to nok') },
   { name: 'Clipboard', hint: 'Type to filter entries...', filter: ['types', 'All Types'], action: 'Paste to Active App',
     html: at => { const c = clips[at]; return `<div class="split"><div><small>Today</small>${clips.map((c, i) =>
       `<button type="button" class="row${i === at ? ' sel' : ''}" data-at="${i}" aria-pressed="${i === at}">${clipIcon(c)}<span>${c.text}</span></button>`).join('')}</div>
