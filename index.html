@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Niwcast: a keyboard launcher for Windows</title>
+<meta name="description" content="Niwcast is a free launcher for Windows, soon to be open source. One hotkey for apps, answers and everything you copied. No account, no telemetry.">
+<meta property="og:title" content="Niwcast">
+<meta property="og:description" content="Press. Type. Done. A free launcher for Windows, inspired by Tinycast.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://rmoura98.github.io/niwcast-website/">
+<meta property="og:image" content="https://rmoura98.github.io/niwcast-website/social-preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="#top"><img src="icon.svg" width="26" height="26" alt="">Niwcast</a>
+  <nav aria-label="Main"><a href="#features">Features</a><a href="#status">Status</a><a href="#extensions">Extensions</a><a class="keep" href="#thanks">Inspiration</a></nav>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+  <p class="pill mono"><i></i>In development for Windows</p>
+  <h1>Press. Type.<br>Done<span class="caret"></span></h1>
+  <p class="lead">A free launcher for Windows, soon to be open source. One hotkey for your apps, quick answers and the things you copied. It needs no account and sends no telemetry.</p>
+  <p class="keys"><kbd>Alt</kbd><kbd>Shift</kbd><kbd>Space</kbd><span>opens Niwcast from anywhere</span></p>
+  <p class="small">You can change the hotkey.</p>
+  <div class="acts"><a class="btn on" href="#features">See how it works</a><a class="btn" href="#status">See what works today</a></div>
+  <ul class="facts mono"><li>Ready in about 55 ms*</li><li>Tauri and Rust, not Electron</li><li>Free, source code coming</li></ul>
+  <p class="small" style="margin-top:14px">*From hotkey to ready for typing, measured on one Windows PC. The download and the source code aren't out yet.</p>
+</div></div>
+
+<section id="features"><div class="wrap">
+  <div class="head"><p class="mono"><b>01</b>Features</p><h2>One panel for the things you do all day.</h2><p>Open it, type a few letters and press Enter. Your hands stay on the keyboard, and the panel gets out of the way.</p></div>
+  <div class="stage">
+    <div class="panel"><div class="q"><span id="lead"></span><span><u id="query">calc</u><span id="hint"></span></span><span id="filter"></span></div><div class="list" id="list"></div><div class="bar"><span id="state"></span><span class="go"><b id="action">Open Application</b><kbd>↵</kbd><u class="more"></u><span class="more">Actions</span><kbd class="more">Ctrl</kbd><kbd class="more">K</kbd></span></div></div>
+    <div class="dock" id="dock" role="group" aria-label="Choose an example"></div>
+    <p class="note">A drawing of the current version, with sample data. Click a copied item or an emoji.</p>
+  </div>
+  <div class="also"><h3>Also coming to Niwcast</h3><span class="small">Planned or being built, not available yet</span></div>
+  <ul class="links"><li>Notes</li><li>Snippets</li><li>File search</li><li>System commands</li><li>Calendar and meetings</li><li>Widgets</li><li>AI chat</li><li>Dictation</li><li>Full settings with backup</li></ul>
+</div></section>
+
+<section id="status"><div class="wrap">
+  <div class="head"><p class="mono"><b>02</b>Status</p><h2>What works today.</h2><p>Niwcast is new. A feature is marked as working once its main job has passed a test in the real app on a Windows PC.</p></div>
+  <div class="box"><p class="top mono"><span>The first version</span><span>Updated 30 December 2026</span></p><div class="cards">
+    <article><div class="shot" aria-hidden="true"><div><kbd>Alt</kbd> <kbd>Shift</kbd> <kbd>Space</kbd></div></div><h3>Panel and hotkey</h3><p>Opens over whatever you are doing, ready for typing. Esc closes it.</p><span class="tag ok">Working</span></article>
+    <article><div class="shot" aria-hidden="true"><div>calc → Calculator</div></div><h3>App search</h3><p>Finds and opens your apps, and learns which ones you use.</p><span class="tag ok">Working</span></article>
+    <article><div class="shot" aria-hidden="true"><div>12 eur to nok</div></div><h3>Calculator</h3><p>Answers math and converts units and currencies as you type.</p><span class="tag ok">Working</span></article>
+    <article><div class="shot" aria-hidden="true"><div>Text, links, colors</div></div><h3>Clipboard history</h3><p>Shows a preview of what you copied. Encrypted, and only on your PC.</p><span class="tag ok">Working</span></article>
+    <article><div class="shot" aria-hidden="true"><div>😀 😍 🔥 🎉</div></div><h3>Emoji</h3><p>Browse by category, or search in several languages.</p><span class="tag ok">Working</span></article>
+    <article><div class="shot" aria-hidden="true"><div>g rust traits</div></div><h3>Quicklinks</h3><p>Opens the pages and searches you use most, right from the panel.</p><span class="tag ok">Working</span></article>
+  </div></div>
+</div></section>
+
+<section id="extensions"><div class="wrap">
+  <div class="head"><p class="mono"><b>03</b>Extensions</p><h2>A store for extensions is coming.</h2><p>Add what you need to Niwcast, and leave out what you don't. Neither extensions nor the store is available yet.</p></div>
+  <div class="two">
+    <ol class="steps">
+      <li><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><div><h3>Find one in the store</h3><p>Look through extensions without leaving Niwcast.</p></div></li>
+      <li><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 20h16"/></svg><div><h3>Install only what you choose</h3><p>Nothing installs or runs until you pick it.</p></div></li>
+      <li><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.5-5.8M20 3v5h-5"/></svg><div><h3>Keep the panel simple</h3><p>Extensions will open in the same panel, with the same keys.</p></div></li>
+    </ol>
+    <div class="store"><div class="panel"><div class="q off">Search the store</div><div class="ghost" aria-hidden="true"><div><i></i><i></i><i></i></div><div><i></i><i></i><i></i></div><div><i></i><i></i><i></i></div><div><i></i><i></i><i></i></div></div><div class="bar"><span>Extension store</span><span class="go">Coming</span></div></div></div>
+  </div>
+</div></section>
+
+<section class="thanks" id="thanks"><div class="wrap">
+  <img src="icon.svg" width="62" height="62" alt="">
+  <h2>Thank you, Tinycast</h2>
+  <p>Niwcast exists because of Tinycast, the wonderful open source launcher for the Mac by Abue Ammar and its contributors. Its search, calculator, emoji, quicklink and clipboard logic is the foundation here, and this website follows its lead too.</p>
+  <p>On a Mac? Use Tinycast. And if Niwcast is useful to you, please star Tinycast.</p>
+  <div class="acts"><a class="btn brandy" href="https://tinycast.dev/">Visit Tinycast</a><a class="btn" href="https://github.com/abue-ammar/tinycast">Star Tinycast on GitHub</a></div>
+  <p class="small">Niwcast is a separate project. It is not made or endorsed by Tinycast's authors.</p>
+</div></section>
+</main>
+
+<footer><div class="wrap"><span>Niwcast is licensed under <a class="text" href="https://www.gnu.org/licenses/agpl-3.0.html">AGPL-3.0</a>. Parts are © 2026 Abue Ammar.</span><nav aria-label="Footer"><a href="#features">Features</a><a href="#status">Status</a><a href="#extensions">Extensions</a><a href="https://github.com/RMoura98/niwcast-website">This site on GitHub</a></nav></div></footer>
+<script src="app.js"></script>
+</body>
+</html>
