@@ -19,7 +19,7 @@ const use = query => `<small>Use “${query}” with...</small>` +
   ['GitHub', 'Google', 'Wikipedia', 'YouTube'].map(n => row([tile('link'), 'Search ' + n, '', 'Quicklink'])).join('');
 
 const clips = [
-  { text: '#14B8A6', type: 'Color', from: 'Paint', at: '14:32' },
+  { text: '#1D6BF3', type: 'Color', from: 'Paint', at: '14:32' },
   { text: 'Meeting moved to 15:00, room 2', type: 'Text', from: 'Notepad', at: '14:20' },
   { text: 'https://github.com/abue-ammar/tinycast', type: 'Link', from: 'Microsoft Edge', at: '13:58' },
   { text: '#FF7F62', type: 'Color', from: 'Paint', at: '13:41' },

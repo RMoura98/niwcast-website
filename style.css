@@ -1,4 +1,4 @@
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0e1212);--ink:light-dark(#0b0f0f,#f2f6f5);--mid:light-dark(#525a5a,#a7b0af);--soft:light-dark(#687271,#8a9594);--line:light-dark(#e5e9e9,#242b2b);--fill:light-dark(#f0f4f4,#161c1c);--accent:light-dark(#0b7a75,#5eead4);--tint:light-dark(#d9f5f0,#113b38);--dot:light-dark(#c3cbcb,#2d3636);--btn:light-dark(#141919,#f2f6f5);--btnink:light-dark(#fff,#0e1212)}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#101216);--ink:light-dark(#0b0d12,#f3f5f9);--mid:light-dark(#535963,#a8aeb9);--soft:light-dark(#686f7b,#8b929f);--line:light-dark(#e6e8ed,#252932);--fill:light-dark(#f1f4f9,#181b21);--accent:light-dark(#195cd6,#7cc8ff);--tint:light-dark(#e0ecff,#14305c);--dot:light-dark(#c4cad5,#2f3440);--btn:light-dark(#14171d,#f3f5f9);--btnink:light-dark(#fff,#101216)}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -32,7 +32,7 @@ nav a:hover{background:var(--fill)}
 .pill{display:inline-flex;align-items:center;gap:9px;padding:6px 14px;border:1px solid var(--line);border-radius:99px;background:var(--bg)}
 .pill i{width:7px;height:7px;border-radius:9px;background:var(--accent)}
 .hero h1{margin:26px 0 22px}
-.caret{display:inline-block;width:.5em;height:.11em;border-radius:9px;background:#14b8a6;margin-left:.08em;animation:blink 1.2s steps(1) infinite}
+.caret{display:inline-block;width:.5em;height:.11em;border-radius:9px;background:#1d6bf3;margin-left:.08em;animation:blink 1.2s steps(1) infinite}
 @keyframes blink{50%{opacity:0}}
 .lead{font-size:17px;max-width:40em}
 .keys{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:30px 0 12px;padding:12px 16px;max-width:672px;background:var(--fill);border-radius:12px;font-size:15px}
@@ -42,14 +42,14 @@ kbd{font:500 13px "IBM Plex Mono",Consolas,monospace;padding:4px 10px;border-rad
 .btn{display:inline-flex;gap:8px;align-items:center;justify-content:center;min-height:46px;padding:0 20px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-weight:600;font-size:15px}
 .btn:hover{border-color:var(--soft)}
 .btn.on{background:var(--btn);color:var(--btnink);border-color:transparent}
-.btn.brandy{background:#0b7a75;color:#fff;border-color:transparent}
+.btn.brandy{background:#195cd6;color:#fff;border-color:transparent}
 .facts{display:flex;flex-wrap:wrap;gap:8px 28px}
 
 section{padding-block:clamp(44px,6vw,68px)}
 .head{max-width:672px;display:grid;gap:14px;margin-bottom:36px}
 .head p:last-child{max-width:36em}
 
-.stage,.store,.shot{background:radial-gradient(70% 90% at 10% 0,#1fae9f,transparent 70%),radial-gradient(60% 90% at 96% 8%,#0e7490,transparent 68%),radial-gradient(90% 80% at 55% 115%,#0a5a5c,transparent 75%),#0a2c30}
+.stage,.store,.shot{background:radial-gradient(70% 90% at 10% 0,#2f8bf5,transparent 70%),radial-gradient(60% 90% at 96% 8%,#1d6bf3,transparent 68%),radial-gradient(90% 80% at 55% 115%,#123f7a,transparent 75%),#0c2348}
 .stage{border-radius:22px;padding:clamp(20px,5vw,64px) clamp(10px,4vw,48px) 22px}
 /* The panel copies the look of the real app (ui/style.css), which starts from Tinycast's sizes. */
 .panel{color-scheme:dark;max-width:760px;margin:auto;background:#1f1f1f;color:#fff;border:1px solid #ffffff33;border-radius:14px;box-shadow:0 30px 70px #0008;overflow:hidden;font-size:14px}
@@ -92,7 +92,7 @@ dd{margin:0;font-weight:500;white-space:nowrap}
 .grid button{height:80px;padding:0;color:#fff;background:#ffffff0d;border:2px solid transparent;border-radius:12px;font:36px/1 "Segoe UI Emoji","Noto Color Emoji",sans-serif}
 .grid button:hover{border-color:#ffffff66}
 .grid button.sel{border-color:#ffffffeb;background:#ffffff1a}
-.panel :focus-visible{outline-color:#5eead4;outline-offset:-2px}
+.panel :focus-visible{outline-color:#6cc7ff;outline-offset:-2px}
 .bar{display:flex;align-items:center;gap:10px;height:42px;padding:0 16px;border-top:1px solid #ffffff1a;background:#232323;font-size:13px;color:#ffffffa6;white-space:nowrap}
 .bar #state{overflow:hidden;text-overflow:ellipsis}
 .bar .go{margin-left:auto;display:flex;align-items:center;gap:7px}
@@ -100,11 +100,11 @@ dd{margin:0;font-weight:500;white-space:nowrap}
 .bar kbd{padding:1px 6px;font:500 12px/18px Inter,sans-serif;background:none;border:1px solid #ffffff33;border-radius:5px;color:inherit}
 .bar .go u{width:1px;height:14px;background:#ffffff33;margin:0 4px}
 .dock{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin:26px auto 0;width:fit-content;padding:6px;border-radius:16px;background:#0007}
-.dock button{min-height:44px;padding:0 15px;border:0;border-radius:11px;background:none;color:#e2f5f2;font:500 14px Inter,sans-serif;cursor:pointer}
+.dock button{min-height:44px;padding:0 15px;border:0;border-radius:11px;background:none;color:#e4eeff;font:500 14px Inter,sans-serif;cursor:pointer}
 .dock button:hover{background:#ffffff1f}
-.dock button[aria-pressed=true]{background:#fff;color:#0a2c30}
+.dock button[aria-pressed=true]{background:#fff;color:#0c2348}
 .dock button:focus-visible{outline-color:#fff}
-.note{text-align:center;color:#d6efec;font-size:13px;margin-top:14px}
+.note{text-align:center;color:#d8e6fc;font-size:13px;margin-top:14px}
 
 .also{display:flex;justify-content:space-between;align-items:baseline;gap:4px 12px;flex-wrap:wrap;margin:48px 0 14px}
 .links{display:grid;grid-template-columns:repeat(3,1fr);column-gap:32px}
