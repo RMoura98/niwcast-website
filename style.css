@@ -25,6 +25,11 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;heigh
 nav{display:flex;gap:2px;font-size:14px}
 nav a{display:flex;align-items:center;min-height:44px;padding:0 12px;border-radius:99px}
 nav a:hover{background:var(--fill)}
+header nav a{gap:7px;font-weight:500}
+header nav [aria-current]{color:var(--ink)}
+header nav svg{flex:none;width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+header nav .gh{fill:currentColor;stroke:none}
+.stars{font:13px "IBM Plex Mono",Consolas,monospace;margin-left:-3px}
 
 .hero{position:relative;isolation:isolate}
 .hero::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(circle,var(--dot) 1.1px,transparent 1.6px) 0 0/28px 28px;mask:linear-gradient(200deg,#000 10%,transparent 62%)}
@@ -140,9 +145,40 @@ figcaption{max-width:46em;font-size:15px}
 .thanks h2{font-size:clamp(36px,6vw,54px)}
 .thanks p{max-width:38em}
 .thanks .acts{justify-content:center;margin:10px 0 0}
+
+/* Docs, Roadmap and Changelog */
+.page{padding-block:clamp(40px,6vw,72px)}
+.page h1{font-size:clamp(38px,5.5vw,56px);margin:12px 0 16px}
+.page h2{font-size:26px}
+.page section{padding-block:0}
+.page kbd{white-space:nowrap}
+.docs p kbd{padding:1px 7px;border-bottom-width:2px}
+.page code,.page pre{font:14px/1.6 "IBM Plex Mono",Consolas,monospace;color:var(--ink);background:var(--fill)}
+.page code{padding:2px 7px;border-radius:6px}
+.page pre{margin:0;padding:14px 16px;border-radius:12px;white-space:pre-wrap;overflow-wrap:anywhere}
+.docs{display:grid;grid-template-columns:190px minmax(0,680px);gap:clamp(32px,6vw,88px);margin-top:48px}
+.docs nav{position:sticky;top:80px;align-self:start;flex-direction:column;margin-left:-12px}
+.docs nav a{min-height:36px}
+.docs section{display:grid;gap:16px;margin-bottom:52px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:11px 16px 11px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;font-weight:500;color:var(--soft)}
+td:first-child{width:42%}
+.page>section{margin-top:56px}
+.group{display:grid;gap:8px;max-width:672px;margin-bottom:20px}
+.plan{display:grid;grid-template-columns:repeat(3,1fr);column-gap:32px;border-top:1px solid var(--line)}
+.plan li{padding:16px 0;border-bottom:1px solid var(--line)}
+.plan h3{font-size:16px}
+.plan p{font-size:15px}
+.end{margin-top:40px}
+.log{display:grid;grid-template-columns:190px minmax(0,680px);gap:20px clamp(32px,6vw,88px);border-top:1px solid var(--line);padding-top:32px!important}
+.log h3{margin:26px 0 10px}
+.log ul{list-style:disc;padding-left:20px;display:grid;gap:7px}
+.log .small{margin-top:26px}
 footer{border-top:1px solid var(--line);font-size:14px}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 24px;padding-block:18px}
 footer nav{flex-wrap:wrap;margin-inline:-12px}
-@media(max-width:860px){.two{grid-template-columns:1fr}.cards,.links{grid-template-columns:1fr 1fr}}
-@media(max-width:560px){header nav a:not(.keep){display:none}.cards,.links{grid-template-columns:1fr}.keys span{margin-left:0;width:100%}.grid{grid-template-columns:repeat(5,1fr)}.grid button{height:62px;font-size:28px}.q{font-size:15px}#filter span,.more{display:none!important}.split{grid-template-columns:1fr;grid-template-rows:auto 1fr}.split .row{height:32px}.look{border-left:0;border-top:1px solid #ffffff1a;margin:6px -8px -6px;padding:6px 14px 2px}.swatch i{height:44px}dl div{line-height:26px}.look small{display:none}.dock button{padding:0 11px}}
+@media(max-width:860px){.two{grid-template-columns:1fr}.cards,.links,.plan{grid-template-columns:1fr 1fr}.docs,.log{grid-template-columns:1fr}.docs nav{position:static;flex-flow:row wrap}.docs{margin-top:28px}}
+@media(max-width:560px){header nav a{padding:0 7px;font-size:13.500px}header nav a:not(#github) svg{display:none}header nav{margin-right:-7px}.cards,.links,.plan{grid-template-columns:1fr}.keys span{margin-left:0;width:100%}.grid{grid-template-columns:repeat(5,1fr)}.grid button{height:62px;font-size:28px}.q{font-size:15px}#filter span,.more{display:none!important}.split{grid-template-columns:1fr;grid-template-rows:auto 1fr}.split .row{height:32px}.look{border-left:0;border-top:1px solid #ffffff1a;margin:6px -8px -6px;padding:6px 14px 2px}.swatch i{height:44px}dl div{line-height:26px}.look small{display:none}.dock button{padding:0 11px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.caret{animation:none}}
+@media(max-width:410px){.brand span{display:none}}
