@@ -39,7 +39,7 @@ nav a:hover{background:var(--fill)}
 kbd{font:500 13px "IBM Plex Mono",Consolas,monospace;padding:4px 10px;border-radius:7px;background:var(--bg);border:1px solid var(--line);border-bottom-width:3px;color:var(--ink)}
 .keys span{margin-left:auto}
 .acts{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 34px}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-weight:600;font-size:15px}
+.btn{display:inline-flex;gap:8px;align-items:center;justify-content:center;min-height:46px;padding:0 20px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-weight:600;font-size:15px}
 .btn:hover{border-color:var(--soft)}
 .btn.on{background:var(--btn);color:var(--btnink);border-color:transparent}
 .btn.brandy{background:#0b7a75;color:#fff;border-color:transparent}
