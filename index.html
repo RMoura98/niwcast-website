@@ -14,8 +14,9 @@
 <link rel="icon" href="favicon-bolt.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Inter:opsz,wght@14..32,400..700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=4">
+<script>try{if(localStorage.theme)document.documentElement.dataset.theme=localStorage.theme}catch{}</script>
 </head>
 <body>
 <header><div class="wrap">
@@ -25,38 +26,37 @@
 
 <main id="top">
 <div class="hero"><div class="wrap">
-  <p class="pill mono"><i></i>In development for Windows</p>
-  <h1>Press. Type.<br>Done<span class="caret"></span></h1>
-  <p class="lead">A free, open source launcher for Windows. One hotkey for your apps, quick answers and the things you copied. It needs no account and sends no telemetry.</p>
-  <p class="keys"><kbd>Alt</kbd><kbd>Space</kbd><span>opens Niwcast from anywhere</span></p>
-  <p class="small">You can change the hotkey.</p>
-  <div class="acts"><a class="btn on" href="#install">Install</a><a class="btn" href="#features">See how it works</a><a class="btn" href="https://github.com/sponsors/RMoura98"><svg width="18" height="18" viewBox="0 0 24 24" fill="#1d6bf3" aria-hidden="true"><path d="M12 20.5C5 15.5 2.5 12 2.5 8.300A5 5 0 0 1 12 6a5 5 0 0 1 9.500 2.300c0 3.700-2.500 7.200-9.500 12.200z"/></svg>Sponsor</a></div>
-  <ul class="facts mono"><li>Ready in about 55 ms*</li><li>Tauri and Rust, not Electron</li><li>Free and open source</li></ul>
-  <p class="small" style="margin-top:14px">*From hotkey to ready for typing, measured on one Windows PC. The download is coming with the first release.</p>
+  <p class="pill mono"><i></i>In development · Windows 11</p>
+  <h1>Stop clicking around.<br>Just start typing<span class="caret"></span></h1>
+  <p class="lead">Niwcast opens your apps, answers quick questions and keeps what you copied. It needs no account and sends no telemetry.</p>
+  <!-- setup --><a class="setup" href="#install"><b>&gt;</b><span>Niwcast for Windows 11</span><em>Coming soon</em></a>
+  <p class="under">Can't wait? <a href="#install">Build it yourself <svg class="out" viewBox="0 0 18 18" aria-hidden="true"><path d="M5 13l8-8M6.500 5H13v6.500"/></svg></a></p>
+  <div class="acts"><a class="btn on" href="#install"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M9 2.500v8.500M5.500 7.500 9 11l3.500-3.500M3 11.500v3.500h12v-3.500"/></svg>Download <span class="soon">soon</span></a><!-- /setup --><a class="btn" href="https://github.com/sponsors/RMoura98"><svg class="heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.500C5 15.500 2.500 12 2.500 8.300A5 5 0 0 1 12 6a5 5 0 0 1 9.500 2.300c0 3.700-2.500 7.200-9.500 12.200z"/></svg>Sponsor</a></div>
+  <ul class="facts mono"><li>Ready in about 55 ms</li><li>No Electron</li><li>Free &amp; open source</li></ul>
 </div></div>
 
 <section id="features"><div class="wrap">
-  <div class="head"><p class="mono"><b>01</b>Features</p><h2>One panel for the things you do all day.</h2><p>Open it, type a few letters and press Enter. Your hands stay on the keyboard, and the panel gets out of the way.</p></div>
-  <div class="stage">
-    <div class="panel"><div class="q"><span id="lead"></span><span><u id="query">calc</u><span id="hint"></span></span><span id="filter"></span></div><div class="list" id="list"></div><div class="bar"><span id="state"></span><span class="go"><b id="action">Open Application</b><kbd>↵</kbd><u class="more"></u><span class="more">Actions</span><kbd class="more">Ctrl</kbd><kbd class="more">K</kbd></span></div></div>
-    <div class="dock" id="dock" role="group" aria-label="Choose an example"></div>
-    <p class="note">A drawing of the app, with sample data. Click a copied item or an emoji.</p>
-  </div>
+  <div class="head"><p class="mono"><b>01</b>Features</p><h2>One panel for the things you do all day.</h2><p>Press Alt+Space, type a few letters and press Enter. Your hands stay on the keyboard, and the panel gets out of the way.</p></div>
+  <div class="screen"><div class="stage">
+    <div class="panel"><div class="q"><span id="lead"></span><span><u id="query"></u><span id="hint"></span></span><span id="filter"></span></div><div class="list" id="list"></div><div class="bar"><span id="state"></span><span class="go"><b id="action">Open Application</b><kbd>↵</kbd><u class="more"></u><span class="more">Actions</span><kbd class="more">Ctrl</kbd><kbd class="more">K</kbd></span></div></div>
+    <div class="taskbar"><div class="dock" id="dock" role="group" aria-label="Choose an example"></div><time id="clock" aria-hidden="true"></time></div>
+  </div></div>
+  <p class="small note">A drawing of the app, with sample data. Pick a feature in the taskbar.</p>
+  <div class="also"><h3>Also in Niwcast</h3><a class="more-link" href="roadmap.html">See the roadmap <svg class="out" viewBox="0 0 18 18" aria-hidden="true"><path d="M5 13l8-8M6.500 5H13v6.500"/></svg></a></div>
+  <ul class="tiles"><li><i style="--c:#1f7bf2"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M5 2.5h5l3 3v10H5z"/></svg></i>File search</li><li><i style="--c:#d99a06"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3 15l1-4 7.5-7.5 3 3L7 14z"/></svg></i>Notes</li><li><i style="--c:#a24be0"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3 3.5h12V12H8l-3.5 3v-3H3z"/></svg></i>AI chat <span class="soon">testing</span></li><li><i style="--c:#f07d12"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M9 2.5v6M5 5a6 6 0 1 0 8 0"/></svg></i>System commands</li><li><i style="--c:#9a7650"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M6 5 2.5 9 6 13M12 5l3.5 4-3.5 4"/></svg></i>Snippets</li><li><i style="--c:#6d7380"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3 5h6m3 0h3M3 13h3m3 0h6M9 3v4M6 11v4"/></svg></i>Settings and hotkeys <span class="soon">testing</span></li><li><i style="--c:#2563eb"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M7.5 10.5l3-3M8 5.5l1.5-1.5a3 3 0 0 1 4.5 4.5L12.5 10M10 12.5 8.5 14A3 3 0 0 1 4 9.5L5.5 8"/></svg></i>Quicklinks editor</li><li><i style="--c:#e5483f"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3 4h12v11H3zM3 7.5h12M6 2.5v3M12 2.5v3"/></svg></i>Calendar</li><li><i style="--c:#e0457b"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M9 2.5a2 2 0 0 0-2 2V9a2 2 0 0 0 4 0V4.5a2 2 0 0 0-2-2M4.5 9a4.5 4.5 0 0 0 9 0M9 13.5V16"/></svg></i>Dictation <span class="soon">testing</span></li><li><i style="--c:#30343d"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M14 11A6 6 0 0 1 7 4a6 6 0 1 0 7 7"/></svg></i>Light, dark and glass</li><li><i style="--c:#5b5fe8"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3 3h5v5H3zM10 3h5v5h-5zM3 10h5v5H3zM10 10h5v5h-5z"/></svg></i>Widgets</li><li><i style="--c:#0f9f8f"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M2.5 5.5H6L7 4h4l1 1.5h3.5V14h-13zM11.5 9.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0"/></svg></i>Camera check <span class="soon">testing</span></li></ul>
+  <p class="small more-note">Each one has passed its tests on a Windows PC, except where it says testing. Most were tested with sample content.</p>
 </div></section>
 
 <section id="status"><div class="wrap">
-  <div class="head"><p class="mono"><b>02</b>Status</p><h2>What works today.</h2><p>Niwcast is new. A feature is marked as working once its main job has passed a test in the real app on a Windows PC.</p></div>
-  <div class="box"><p class="top mono"><span>Captured in Niwcast on Windows, with sample content</span><span>Updated 31 December 2026</span></p><div class="cards">
-    <article><div class="shot"><img src="images/panel.webp" width="750" height="475" loading="lazy" alt="The open panel with a list of apps and the Niwcast menu"></div><h3>Panel and hotkey</h3><p>Opens over whatever you are doing, ready for typing. Esc closes it.</p><span class="tag ok">Working</span></article>
-    <article><div class="shot"><img src="images/apps.webp" width="750" height="475" loading="lazy" alt="The panel listing apps such as Calculator, Clock and Notepad"></div><h3>App search</h3><p>Finds and opens your apps, and learns which ones you use.</p><span class="tag ok">Working</span></article>
-    <article><div class="shot"><img src="images/calculator.webp" width="750" height="475" loading="lazy" alt="12 euros converted to 127.47 Norwegian kroner"></div><h3>Calculator</h3><p>Answers math and converts units and currencies as you type.</p><span class="tag ok">Working</span></article>
-    <article><div class="shot"><img src="images/clipboard.webp" width="750" height="475" loading="lazy" alt="A list of copied items beside a preview of a purple color"></div><h3>Clipboard history</h3><p>Shows a preview of what you copied. Encrypted, and only on your PC.</p><span class="tag ok">Working</span></article>
-    <article><div class="shot"><img src="images/emoji.webp" width="750" height="475" loading="lazy" alt="A grid of smiley emoji"></div><h3>Emoji</h3><p>Browse by category, or search in several languages.</p><span class="tag ok">Working</span></article>
-    <article><div class="shot"><img src="images/quicklinks.webp" width="750" height="475" loading="lazy" alt="The light look, offering to search GitHub, Google, Wikipedia and YouTube"></div><h3>Quicklinks</h3><p>Opens the pages and searches you use most, right from the panel.</p><span class="tag ok">Working</span></article>
+  <div class="head"><p class="mono"><b>02</b>Status</p><h2>Working today.</h2><p>These pictures come from Niwcast itself, running on a Windows PC. Click one to enlarge it.</p></div>
+  <div class="box"><p class="top mono"><span><i></i>Captured in Niwcast</span><span>With sample content</span></p><div class="cards">
+    <article><button type="button" class="shot"><img src="images/panel.webp" width="750" height="475" loading="lazy" alt="The open panel with a list of apps and the Niwcast menu"></button><h3>Panel and hotkey</h3><p>Ready for typing about 55 ms after the hotkey, measured on one Windows PC. Esc closes it.</p></article>
+    <article><button type="button" class="shot"><img src="images/apps.webp" width="750" height="475" loading="lazy" alt="The panel listing apps such as Calculator, Clock and Notepad"></button><h3>App search</h3><p>Finds and opens your apps, and learns which ones you use.</p></article>
+    <article><button type="button" class="shot"><img src="images/calculator.webp" width="750" height="475" loading="lazy" alt="12 euros converted to 127.47 Norwegian kroner"></button><h3>Calculator</h3><p>Answers math and converts units and currencies as you type.</p></article>
+    <article><button type="button" class="shot"><img src="images/clipboard.webp" width="750" height="475" loading="lazy" alt="A list of copied items beside a preview of a purple color"></button><h3>Clipboard history</h3><p>Shows a preview of what you copied. Encrypted, and only on your PC.</p></article>
+    <article><button type="button" class="shot"><img src="images/emoji.webp" width="750" height="475" loading="lazy" alt="A grid of smiley emoji"></button><h3>Emoji</h3><p>Browse by category, or search in several languages.</p></article>
+    <article><button type="button" class="shot"><img src="images/quicklinks.webp" width="750" height="475" loading="lazy" alt="The light look, offering to search GitHub, Google, Wikipedia and YouTube"></button><h3>Quicklinks</h3><p>Opens the pages and searches you use most, right from the panel.</p></article>
   </div></div>
-  <div class="also"><h3>Also passed on Windows, with sample content</h3><span class="small">The last check, on screen, is still to come</span></div>
-  <ul class="links"><li>File search</li><li>System commands</li><li>Quicklinks editor</li><li>Notes and snippets</li><li>Calendar and widgets</li><li>AI chat, with a pretend model</li></ul>
-  <p class="small more-note">Settings, dictation and the camera are still being tested. See <a class="text" href="roadmap.html">the roadmap</a>.</p>
 </div></section>
 
 <section id="install"><div class="wrap">
@@ -71,14 +71,14 @@ powershell -ExecutionPolicy Bypass -File run.ps1</pre>
 </div></section>
 
 <section id="extensions"><div class="wrap">
-  <div class="head"><p class="mono"><b>04</b>Extensions</p><h2>Coming soon: extensions, with a built-in store to find them.</h2><p>Add what you need to Niwcast, and leave out what you don't. Extensions are not in the first version.</p></div>
+  <div class="head"><p class="mono"><b>04</b>Extensions</p><h2>Coming soon: extensions and a store.</h2><p>Add what you need to Niwcast, and leave out what you don't. Extensions are not in the first version.</p></div>
   <div class="two">
     <ol class="steps">
       <li><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><div><h3>Find one in the store</h3><p>Look through extensions without leaving Niwcast.</p></div></li>
       <li><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 20h16"/></svg><div><h3>Install only what you choose</h3><p>Nothing installs or runs until you pick it.</p></div></li>
       <li><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.5-5.8M20 3v5h-5"/></svg><div><h3>Keep the panel simple</h3><p>Extensions will open in the same panel, with the same keys.</p></div></li>
     </ol>
-    <div class="store"><div class="panel"><div class="q off">Search the store</div><div class="ghost" aria-hidden="true"><div><i></i><i></i><i></i></div><div><i></i><i></i><i></i></div><div><i></i><i></i><i></i></div><div><i></i><i></i><i></i></div></div><div class="bar"><span>Extension store</span><span class="go">Coming</span></div></div></div>
+    <div class="store"><div class="panel"><div class="q off">Search the store</div><div class="ghost" aria-hidden="true"><div><i></i><i></i><i></i></div><div><i></i><i></i><i></i></div><div><i></i><i></i><i></i></div><div><i></i><i></i><i></i></div></div><div class="bar"><span>Extension store</span><span class="go">Coming soon</span></div></div></div>
   </div>
   <figure class="quote">
     <p class="small">What Tinycast is planning for the Mac</p>
@@ -96,9 +96,10 @@ powershell -ExecutionPolicy Bypass -File run.ps1</pre>
   <p class="small">Niwcast is a separate project. It is not made or endorsed by Tinycast's authors.</p>
 </div></section>
 </main>
+<dialog id="zoom" aria-label="Enlarged picture"><img alt=""></dialog>
 
-<footer><div class="wrap"><span>Niwcast is licensed under <a class="text" href="https://www.gnu.org/licenses/agpl-3.0.html">AGPL-3.0</a>. Parts are © 2026 Abue Ammar.</span><nav aria-label="Footer"><a href="#features">Features</a><a href="#status">Status</a><a href="#install">Install</a><a href="#extensions">Extensions</a><a href="#thanks">Inspiration</a><a href="https://github.com/sponsors/RMoura98">Sponsor</a><a href="https://github.com/RMoura98/niwcast">Source code</a></nav></div></footer>
-<script src="app.js"></script>
-<script src="github.js"></script>
+<footer><div class="wrap"><span><img src="logo-bolt.svg" width="18" height="18" alt="">© 2026 Niwcast · <a href="https://www.gnu.org/licenses/agpl-3.0.html">AGPL-3.0</a> · Parts © Abue Ammar</span><nav aria-label="Footer"><a href="docs.html">Docs</a><a href="#extensions">Extensions</a><a href="https://github.com/RMoura98/niwcast">GitHub</a><a href="https://github.com/sponsors/RMoura98">Sponsor</a></nav><div class="theme" role="group" aria-label="Theme"><button type="button" data-set="light" aria-label="Light"><svg viewBox="0 0 18 18"><path d="M12 9a3 3 0 1 1-6 0 3 3 0 0 1 6 0M9 1.500v1.500M9 15v1.500M1.500 9H3M15 9h1.500M3.700 3.700l1 1M13.300 13.300l1 1M3.700 14.300l1-1M13.300 4.700l1-1"/></svg></button><button type="button" data-set="" aria-label="Same as my device"><svg viewBox="0 0 18 18"><path d="M2.500 3h13v9.500h-13zM6.500 15.500h5M9 12.500v3"/></svg></button><button type="button" data-set="dark" aria-label="Dark"><svg viewBox="0 0 18 18"><path d="M14 11A6 6 0 0 1 7 4a6 6 0 1 0 7 7"/></svg></button></div></div></footer>
+<script src="app.js?v=4"></script>
+<script src="site.js?v=4"></script>
 </body>
 </html>
