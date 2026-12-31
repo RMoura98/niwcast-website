@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Inter:opsz,wght@14..32,400..700&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=5">
 <script>try{if(localStorage.theme)document.documentElement.dataset.theme=localStorage.theme}catch{}</script>
 </head>
 <body>
@@ -25,15 +25,15 @@
 </div></header>
 
 <main class="wrap page">
-<div class="top"><p class="mono"><b>Docs</b></p><h1>How to use Niwcast</h1><p class="lead">This describes the first version, which is still being tested. The download is coming with it.</p></div>
+<div class="top"><p class="mono"><b>Docs</b></p><h1>How to use Niwcast</h1><p class="lead">Everything you need to start with version 0.1.0, the first release.</p></div>
 <div class="docs"><nav aria-label="On this page"><a href="#install">Install</a><a href="#open">Open and close</a><a href="#keys">Keys</a><a href="#apps">Apps</a><a href="#calculator">Calculator</a><a href="#clipboard">Clipboard history</a><a href="#emoji">Emoji</a><a href="#quicklinks">Quicklinks</a><a href="#settings">Settings</a><a href="#privacy">Privacy</a></nav><div><section id="install"><h2>Install</h2>
-<!-- download --><p><strong>The download is coming with the first release.</strong> It will be one setup file for Windows 11. Open it and you're done, with no admin rights needed.</p><!-- /download -->
+<!-- download --><p>On Windows 11, <a class="text" href="https://github.com/RMoura98/niwcast/releases/download/v0.1.0/Niwcast_0.1.0_x64-setup.exe">download the setup file</a> (24 MB) and open it. It installs for your user only, with no admin rights needed. Then press Alt+Space.</p><p><strong>Windows may show a blue warning,</strong> because the file isn't signed yet. Choose <strong>More info</strong>, then <strong>Run anyway</strong>.</p><!-- /download -->
 <details><summary>Build it yourself</summary><div>
 <p>On Windows 11, with <a class="text" href="https://rustup.rs">Rust</a> (MSVC) and the Visual Studio C++ Build Tools:</p>
 <pre>git clone https://github.com/RMoura98/niwcast
 cd niwcast
 powershell -ExecutionPolicy Bypass -File run.ps1</pre>
-<p>This builds Niwcast and starts it. The <code>main</code> branch only has the panel, its hotkey and its menu for now. The script tells you which hotkey opens it. The other features are in an <a class="text" href="https://github.com/RMoura98/niwcast/pulls">open pull request</a> until the tests are done.</p></div></details></section>
+<p>This builds Niwcast and starts it. Add <code>-Installer</code> to make the setup file too.</p></div></details></section>
 <section id="open"><h2>Open and close</h2>
 <p>Press <kbd>Alt</kbd> <kbd>Space</kbd> anywhere, type a few letters and press <kbd>Enter</kbd>. Press the hotkey again, or <kbd>Esc</kbd>, to close the panel.</p>
 <p class="small">While another app holds Alt+Space, Alt+Shift+Space opens Niwcast instead.</p></section>
@@ -83,6 +83,6 @@ powershell -ExecutionPolicy Bypass -File run.ps1</pre>
 </main>
 
 <footer><div class="wrap"><span><img src="logo-bolt.svg" width="18" height="18" alt="">© 2026 Niwcast · <a href="https://www.gnu.org/licenses/agpl-3.0.html">AGPL-3.0</a> · Parts © Abue Ammar</span><nav aria-label="Footer"><a href="docs.html">Docs</a><a href="index.html#extensions">Extensions</a><a href="https://github.com/RMoura98/niwcast">GitHub</a><a href="https://github.com/sponsors/RMoura98">Sponsor</a></nav><div class="theme" role="group" aria-label="Theme"><button type="button" data-set="light" aria-label="Light"><svg viewBox="0 0 18 18"><path d="M12 9a3 3 0 1 1-6 0 3 3 0 0 1 6 0M9 1.500v1.500M9 15v1.500M1.500 9H3M15 9h1.500M3.700 3.700l1 1M13.300 13.300l1 1M3.700 14.300l1-1M13.300 4.700l1-1"/></svg></button><button type="button" data-set="" aria-label="Same as my device"><svg viewBox="0 0 18 18"><path d="M2.500 3h13v9.500h-13zM6.500 15.500h5M9 12.500v3"/></svg></button><button type="button" data-set="dark" aria-label="Dark"><svg viewBox="0 0 18 18"><path d="M14 11A6 6 0 0 1 7 4a6 6 0 1 0 7 7"/></svg></button></div></div></footer>
-<script src="site.js?v=4"></script>
+<script src="site.js?v=5"></script>
 </body>
 </html>

@@ -44,6 +44,8 @@ header nav .gh{fill:currentColor;stroke:none}
 .setup:hover{border-color:var(--soft)}
 .setup b{font-weight:500;color:var(--accent)}
 .setup em{margin-left:auto;font:500 12px Inter,sans-serif;color:var(--soft);white-space:nowrap}
+.log p+h3{margin-top:22px}
+.head p{max-width:36em}
 .under{font-size:14px;color:var(--soft);padding-left:4px}
 .under a,.more-link{color:var(--mid)}
 .under a:hover{color:var(--ink)}
