@@ -55,7 +55,7 @@ section{padding-block:clamp(44px,6vw,68px)}
 .head p:last-child{max-width:36em}
 
 .stage,.store,.shot{background:radial-gradient(70% 90% at 10% 0,#2f8bf5,transparent 70%),radial-gradient(60% 90% at 96% 8%,#1d6bf3,transparent 68%),radial-gradient(90% 80% at 55% 115%,#123f7a,transparent 75%),#0c2348}
-.stage{border-radius:22px;padding:clamp(20px,5vw,64px) clamp(10px,4vw,48px) 22px}
+.stage{background:linear-gradient(transparent 60%,#050b1ccc) 0 0,#050b1c url(images/wallpaper.webp) center/cover;border-radius:22px;padding:clamp(20px,5vw,64px) clamp(10px,4vw,48px) 22px}
 /* The panel copies the look of the real app (ui/style.css), which starts from Tinycast's sizes. */
 .panel{color-scheme:dark;max-width:760px;margin:auto;background:#1f1f1f;color:#fff;border:1px solid #ffffff33;border-radius:14px;box-shadow:0 30px 70px #0008;overflow:hidden;font-size:14px}
 .panel svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;display:block}
@@ -146,6 +146,14 @@ figcaption{max-width:46em;font-size:15px}
 .thanks p{max-width:38em}
 .thanks .acts{justify-content:center;margin:10px 0 0}
 
+strong{color:var(--ink);font-weight:600}
+.more-note{margin-top:20px}
+details{max-width:680px;border:1px solid var(--line);border-radius:14px}
+summary{cursor:pointer;padding:13px 18px;font-weight:600;color:var(--ink)}
+summary:hover{color:var(--accent)}
+details>div{display:grid;gap:14px;padding:2px 18px 18px}
+details kbd{padding:1px 7px;border-bottom-width:2px;white-space:nowrap}
+
 /* Docs, Roadmap and Changelog */
 .page{padding-block:clamp(40px,6vw,72px)}
 .page h1{font-size:clamp(38px,5.5vw,56px);margin:12px 0 16px}
@@ -153,9 +161,9 @@ figcaption{max-width:46em;font-size:15px}
 .page section{padding-block:0}
 .page kbd{white-space:nowrap}
 .docs p kbd{padding:1px 7px;border-bottom-width:2px}
-.page code,.page pre{font:14px/1.6 "IBM Plex Mono",Consolas,monospace;color:var(--ink);background:var(--fill)}
-.page code{padding:2px 7px;border-radius:6px}
-.page pre{margin:0;padding:14px 16px;border-radius:12px;white-space:pre-wrap;overflow-wrap:anywhere}
+.page code,.page pre,details code,details pre{font:14px/1.6 "IBM Plex Mono",Consolas,monospace;color:var(--ink);background:var(--fill)}
+.page code,details code{padding:2px 7px;border-radius:6px}
+.page pre,details pre{margin:0;padding:14px 16px;border-radius:12px;white-space:pre-wrap;overflow-wrap:anywhere}
 .docs{display:grid;grid-template-columns:190px minmax(0,680px);gap:clamp(32px,6vw,88px);margin-top:48px}
 .docs nav{position:sticky;top:80px;align-self:start;flex-direction:column;margin-left:-12px}
 .docs nav a{min-height:36px}
