@@ -33,10 +33,10 @@
 <pre>git clone https://github.com/RMoura98/niwcast
 cd niwcast
 powershell -ExecutionPolicy Bypass -File run.ps1</pre>
-<p>This builds Niwcast and starts it. The <code>main</code> branch only has the panel, its hotkey and its menu for now, and opens with <kbd>Alt</kbd> <kbd>Shift</kbd> <kbd>Space</kbd>. The other features are in <a class="text" href="https://github.com/RMoura98/niwcast/pulls">open pull requests</a> until they are tested.</p></div></details></section>
+<p>This builds Niwcast and starts it. The <code>main</code> branch only has the panel, its hotkey and its menu for now. The script tells you which hotkey opens it. The other features are in an <a class="text" href="https://github.com/RMoura98/niwcast/pulls">open pull request</a> until the tests are done.</p></div></details></section>
 <section id="open"><h2>Open and close</h2>
 <p>Press <kbd>Alt</kbd> <kbd>Space</kbd> anywhere, type a few letters and press <kbd>Enter</kbd>. Press the hotkey again, or <kbd>Esc</kbd>, to close the panel.</p>
-<p>If another app already uses Alt+Space, Niwcast opens with <kbd>Alt</kbd> <kbd>Shift</kbd> <kbd>Space</kbd> instead. Alt+Space and this fallback are still being tested, together with the first release.</p></section>
+<p class="small">While another app holds Alt+Space, Alt+Shift+Space opens Niwcast instead.</p></section>
 <section id="keys"><h2>Keys</h2>
 <table><thead><tr><th>Key</th><th>What it does</th></tr></thead><tbody>
 <tr><td><kbd>Alt</kbd> <kbd>Space</kbd></td><td>Opens or closes Niwcast</td></tr>
@@ -70,12 +70,11 @@ powershell -ExecutionPolicy Bypass -File run.ps1</pre>
 </tbody></table>
 <p>You can add, change, import and export your own quicklinks in the editor.</p></section>
 <section id="settings"><h2>Settings</h2>
-<p>The settings window is still being tested. The settings are kept in this file, and changes to it apply after you restart Niwcast:</p>
+<p>Press <kbd>Ctrl</kbd> <kbd>,</kbd> to open the settings. They are kept in this file, and changes you make in the file itself apply after you restart Niwcast:</p>
 <pre>%APPDATA%\app.niwcast.launcher\settings.json</pre>
 <table><thead><tr><th>Setting</th><th>Values</th></tr></thead><tbody>
 <tr><td><code>hotkey</code></td><td>For example <code>Alt+Space</code></td></tr>
 <tr><td><code>appearance</code></td><td><code>dark</code>, <code>light</code> or <code>system</code></td></tr>
-<tr><td><code>glass</code></td><td><code>true</code> lets the desktop show through, blurred</td></tr>
 <tr><td><code>windowMode</code></td><td><code>expanded</code>, or <code>compact</code> for a slim bar that grows as you type</td></tr>
 </tbody></table></section>
 <section id="privacy"><h2>Privacy</h2>
