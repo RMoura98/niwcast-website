@@ -41,7 +41,12 @@ header nav .gh{fill:currentColor;stroke:none}
 @keyframes blink{50%{opacity:0}}
 .lead{font-size:17px;line-height:1.55;max-width:39em}
 .setup{display:flex;align-items:center;gap:12px;max-width:672px;min-height:44px;margin:30px 0 10px;padding:0 15px;background:var(--fill);border:1px solid var(--line);border-radius:12px;font:14px "IBM Plex Mono",Consolas,monospace;color:var(--ink)}
-.setup:hover{border-color:var(--soft)}
+.setup code{font:inherit;padding:0!important;background:none!important;white-space:nowrap}
+.copy{display:flex;align-items:center;gap:6px;min-height:36px;margin:0 -8px 0 auto;padding:0 8px;border:0;border-radius:8px;background:none;color:var(--mid);font:500 12px Inter,sans-serif;cursor:pointer}
+.copy:hover{color:var(--ink)}
+.copy.done{color:var(--accent)}
+.copy svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.400;stroke-linejoin:round}
+.head .setup,.docs .setup{width:100%;margin:0}
 .setup b{font-weight:500;color:var(--accent)}
 .setup em{margin-left:auto;font:500 12px Inter,sans-serif;color:var(--soft);white-space:nowrap}
 .log p+h3{margin-top:22px}
@@ -223,6 +228,7 @@ footer nav a{padding:0 9px}
 .theme button:hover,.theme [aria-pressed=true]{color:var(--ink)}
 .theme svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.400;stroke-linecap:round;stroke-linejoin:round}
 @media(max-width:860px){.two{grid-template-columns:1fr}.cards,.tiles,.plan{grid-template-columns:1fr 1fr}.docs,.log{grid-template-columns:1fr}.docs nav{position:static;flex-flow:row wrap}.docs{margin-top:28px}}
-@media(max-width:560px){header nav a{padding:0 7px;font-size:13.500px}header nav a:not(#github) svg{display:none}header nav{margin-right:-7px}.cards,.tiles,.plan{grid-template-columns:1fr}.grid{grid-template-columns:repeat(5,1fr)}.grid button{height:62px;font-size:28px}.q{font-size:15px}#filter span,.more{display:none!important}.split{grid-template-columns:1fr;grid-template-rows:auto 1fr}.split .row{height:32px}.look{border-left:0;border-top:1px solid #ffffff1a;margin:6px -8px -6px;padding:6px 14px 2px}.swatch i{height:44px}dl div{line-height:26px}.look small{display:none}.taskbar time{display:none}.btn,.setup{min-height:46px}.setup{font-size:13px;gap:9px;padding:0 12px}footer nav,.theme{margin-left:-9px}}
+@media(max-width:560px){header nav a{padding:0 7px;font-size:13.500px}header nav a:not(#github) svg{display:none}header nav{margin-right:-7px}.cards,.tiles,.plan{grid-template-columns:1fr}.grid{grid-template-columns:repeat(5,1fr)}.grid button{height:62px;font-size:28px}.q{font-size:15px}#filter span,.more{display:none!important}.split{grid-template-columns:1fr;grid-template-rows:auto 1fr}.split .row{height:32px}.look{border-left:0;border-top:1px solid #ffffff1a;margin:6px -8px -6px;padding:6px 14px 2px}.swatch i{height:44px}dl div{line-height:26px}.look small{display:none}.taskbar time{display:none}.btn,.setup{min-height:46px}.setup{font-size:12.500px;gap:8px;padding:0 12px}footer nav,.theme{margin-left:-9px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.caret{animation:none}}
 @media(max-width:410px){.brand span{display:none}}
+@media(max-width:380px){.copy span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}

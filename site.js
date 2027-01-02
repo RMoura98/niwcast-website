@@ -17,3 +17,13 @@ themes.forEach(b => b.addEventListener('click', () => {
   mark();
 }));
 mark();
+
+document.querySelectorAll('.copy').forEach(button => button.addEventListener('click', async () => {
+  const label = button.querySelector('span');
+  try {
+    await navigator.clipboard.writeText(button.previousElementSibling.textContent);
+    label.textContent = 'Copied';
+    button.classList.add('done');
+  } catch { label.textContent = 'Press Ctrl+C'; getSelection().selectAllChildren(button.previousElementSibling); }
+  setTimeout(() => { label.textContent = 'Copy'; button.classList.remove('done'); }, 2000);
+}));
